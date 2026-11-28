@@ -7,7 +7,6 @@ A monochrome responsive DEX landing page
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS
 - **Animations**: Framer Motion
-- **Icons**: lucide-react
 
 ## 🚀 Run Locally
 
