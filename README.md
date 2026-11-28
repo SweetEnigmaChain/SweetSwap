@@ -6,7 +6,6 @@ A monochrome responsive DEX landing page
 - **Framework**: React 18 + Vite
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS
-- **Animations**: Framer Motion
 
 ## 🚀 Run Locally
 
