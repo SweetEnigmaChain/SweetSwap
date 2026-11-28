@@ -1,6 +1,6 @@
 # SWEET SWAP
 
-A responsive DEX landing page 
+A monochrome responsive DEX landing page 
 
 ## 🛠 Tech Stack
 - **Framework**: React 18 + Vite
