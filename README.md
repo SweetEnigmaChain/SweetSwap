@@ -1,7 +1,13 @@
 # SWEET SWAP
 
-A responsive monochrome DEX landing page built with React, Vite, TypeScript,
-Tailwind CSS, Framer Motion, and lucide-react.
+A responsive monochrome DEX landing page 
+
+## 🛠 Tech Stack
+- **Framework**: React 18 + Vite
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: lucide-react
 
 ## 🚀 Run Locally
 
@@ -17,3 +23,4 @@ npm install
 
 # 4. Start the development server
 npm run dev
+
